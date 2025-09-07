@@ -1,0 +1,46 @@
+[
+    {
+        "role": "user",
+        "content": "hello"
+    },
+    {
+        "role": "user",
+        "content": "Hello naksha."
+    },
+    {
+        "role": "assistant",
+        "content": "Hello puskar."
+    },
+    {
+        "role": "user",
+        "content": "How are you?"
+    },
+    {
+        "role": "assistant",
+        "content": "I'm functioning properly."
+    },
+    {
+        "role": "user",
+        "content": "Okay."
+    },
+    {
+        "role": "assistant",
+        "content": "What's on your mind?"
+    },
+    {
+        "role": "user",
+        "content": "90% people lose money."
+    },
+    {
+        "role": "assistant",
+        "content": "You're referring to a common statistic about investing."
+    },
+    {
+        "role": "user",
+        "content": "Stock market kaise chalte hain market."
+    },
+    {
+        "role": "assistant",
+        "content": "The stock market operates based on the laws of supply and demand."
+    }
+]
